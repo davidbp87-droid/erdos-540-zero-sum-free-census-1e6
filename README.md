@@ -1,5 +1,8 @@
 # Erdős #540 — zero-sum-free subsets of Z/n: constructions census and exact a(n) to 50
 
+> **Correction / citation update (2026-12-26).** The exact values to n=50 were already known: OEIS A034463 is exhaustive through n=87 (submission fdo429). Only the lower-bound construction table may be new. Any wording below claiming the exact verification to n=50 as a claimed advance is withdrawn; it is a confirmation. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Finite partial result only. Erdős #540 asks whether every subset of Z/NZ of size >>sqrt(N) has a nonempty zero-sum subset; proved by Olson (prime N) and Szemerédi (all N), with Balandraud's exact value for primes. Erdős Problem a Day lists prize none. OEIS A034463 records a(n), the largest zero-sum-free subset size, with exhaustive search for the first 87 terms and four constructions. This package is not a solution
 of the original problem and claims no prize.
 
@@ -18,4 +21,4 @@ the table, summary and verifier output.
 
 ## Novelty check (2026-12-25, dated search, not priority proof)
 
-Erdős Problem a Day #540: "NOBODY HAS SENT US AN ATTEMPT YET", prize none. OEIS A034463 comments/Links read 2026-12-25: first 87 terms exhaustive, four constructions, decreases at n=43,53,63,87. No December-2026 Zenodo/DataCite record located. Strict "untouched" does not hold; claimed are only the constructions census to 10^6 and exact verification to n=50.
+Erdős Problem a Day #540: "NOBODY HAS SENT US AN ATTEMPT YET", prize none. OEIS A034463 comments/Links read 2026-12-25: first 87 terms exhaustive, four constructions, decreases at n=43,53,63,87. No December-2026 Zenodo/DataCite record located. Strict "untouched" does not hold; claimed is only the lower-bound constructions census to 10^6; exact values to n=50 were already known (OEIS exhaustive to 87) and are a confirmation only.

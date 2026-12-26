@@ -1,0 +1,8 @@
+N=1000000
+decreases=247465
+max_ratio=0.99999925
+argmax_ratio=998286
+method_best_1=748726
+method_best_2=2821
+method_best_3=248311
+method_best_4=142
